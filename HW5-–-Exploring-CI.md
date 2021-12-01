@@ -17,5 +17,5 @@ I have learned how to make incremental builds in Jenkins.
 I have also learned what the weather symbols mean, how to check the logs, how to look for failed builds, and also the fact that even popular builds don't always succeed.
 
 Screenshots:
-![Jenkins Incremental Builds](https://imgur.com/a/iX8J4OS)
-![Jenkins Dashboard](https://imgur.com/a/DZq1DMO)
+![Jenkins Incremental Builds](https://i.imgur.com/vwAz0u5.png)
+![Jenkins Dashboard](https://i.imgur.com/3KUUTTa.png)
