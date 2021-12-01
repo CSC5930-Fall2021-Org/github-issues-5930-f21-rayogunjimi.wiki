@@ -19,5 +19,7 @@ I have also learned what the weather symbols mean, how to check the logs, how to
 Screenshots:
  - Jenkins Incremental Builds
 ![Jenkins Incremental Builds](https://i.imgur.com/vwAz0u5.png)
+
+
  - Jenkins Dashboard
 ![Jenkins Dashboard](https://i.imgur.com/3KUUTTa.png)
